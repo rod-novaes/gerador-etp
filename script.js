@@ -1320,7 +1320,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    function getConsolidatedDataForExport() {
+        function getConsolidatedDataForExport() {
 		const data = [];
 		const tabOrder = ['identificacao', 'cap1', 'cap2', 'cap3', 'cap4', 'cap5', 'cap6', 'cap7', 'cap8', 'cap9', 'anexos'];
         const isSimplificado = document.body.classList.contains('etp-simplificado-mode');
@@ -1375,6 +1375,13 @@ document.addEventListener('DOMContentLoaded', () => {
                 const processedRadioGroups = new Set();
 
                 formGroups.forEach(group => {
+                    // --- INÍCIO DA CORREÇÃO ---
+                    // Ignora grupos de formulário que estão dentro de um item dinâmico, pois eles serão processados depois.
+                    if (group.closest('.solucao-item, .risco-item, .contratacao-item, .anexo-item')) {
+                        return;
+                    }
+                    // --- FIM DA CORREÇÃO ---
+
                     if (!isFieldLogicallyActive(group)) return;
 
                     const labelElement = group.querySelector('label');
@@ -1415,9 +1422,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         if (!isFieldLogicallyActive(item)) return;
 						const subFields = [];
 						item.querySelectorAll('label[for]').forEach(subLabel => {
-                            // --- INÍCIO DA CORREÇÃO ---
                             if (subLabel.closest('.scrollable-checkbox-group')) return;
-                            // --- FIM DA CORREÇÃO ---
 
 							const subInput = document.getElementById(subLabel.getAttribute('for'));
 							if (subInput) {
