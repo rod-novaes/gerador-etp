@@ -1000,7 +1000,7 @@ table.consolidation-sub-table td:first-child {
 }
 
 .about-icon {
-    font-size: 1.2em;
+    font-size: 0.8em;
     color: #b0c4de; /* Cor sutil */
     cursor: pointer;
     transition: color 0.2s ease-in-out, transform 0.2s ease-in-out;
@@ -1086,4 +1086,48 @@ table.consolidation-sub-table td:first-child {
 
 .manual-content-block li {
     margin-bottom: 8px;
+}
+
+/* --- ESTILOS PARA O BANNER DE ALERTA BETA --- */
+
+#beta-alert-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    background-color: #fff3cd; /* Tom de amarelo para alerta */
+    color: #856404; /* Cor de texto que contrasta com o fundo */
+    border-bottom: 1px solid #ffeeba;
+    font-size: 0.9em;
+    width: 90%;
+    max-width: 1600px;
+    margin: 0 auto; /* Centraliza o banner */
+    margin-top: 0px; /* Puxa o banner para cima para remover o espaço extra */
+    margin-bottom: -25px; /* Puxa a área de conteúdo para cima para remover o espaço extra */
+    border-radius: 0 0 8px 8px; /* Arredonda apenas os cantos inferiores */
+    box-sizing: border-box;
+}
+
+.beta-alert-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#close-beta-alert {
+    font-size: 24px;
+    font-weight: bold;
+    color: #856404;
+    cursor: pointer;
+    transition: color 0.2s ease;
+    padding: 0 10px;
+}
+
+#close-beta-alert:hover {
+    color: #5a4202;
+}
+
+.alert_link{
+    color: rgb(74, 74, 236);
+    text-decoration: none;
 }

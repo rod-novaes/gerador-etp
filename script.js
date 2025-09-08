@@ -1959,6 +1959,16 @@ document.addEventListener('DOMContentLoaded', () => {
             currentEtpFilename = filename; 
         });
 
+        // Listener para fechar o banner de alerta beta
+        const betaBanner = document.getElementById('beta-alert-banner');
+        const closeBetaBannerBtn = document.getElementById('close-beta-alert');
+
+        if (betaBanner && closeBetaBannerBtn) {
+            closeBetaBannerBtn.addEventListener('click', () => {
+                betaBanner.style.display = 'none';
+            });
+        }
+
         // Listener para formatação do campo SEI
         document.getElementById('etp_numero_processo_sei').addEventListener('input', (e) => formatSEIProcess(e.target));
 
