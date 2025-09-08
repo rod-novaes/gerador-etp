@@ -28,7 +28,7 @@ const GROQ_API_URL = 'https://api.groq.com/openai/v1/chat/completions';
 // Lista de modelos de LLM padrão, recomendados pelo aplicativo.
 // Esta lista será usada quando o usuário optar pela configuração "padrão" no modal de configurações de IA.
 // A ordem representa a prioridade de uso (fallback).
-const LLM_MODELS_PRIORITY = ["llama3-70b-8192", "llama-3.3-70b-versatile", "llama3-8b-8192"];
+const LLM_MODELS_PRIORITY = ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"];
 
 
 // --- MAPEAMENTO DE CAMPOS CONDICIONAIS ---
