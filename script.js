@@ -1164,7 +1164,7 @@ document.addEventListener('DOMContentLoaded', () => {
         };
     }
 
-    function updateConsolidatedETP() {
+        function updateConsolidatedETP() {
         const container = document.getElementById('consolidation_container');
         if (!container) return;
         container.innerHTML = '<p class="placeholder-text">Gerando visualização consolidada...</p>';
@@ -1178,8 +1178,15 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!chapterElement) return;
 
             const navButton = document.querySelector(`.tab-button[data-tab-target="${tabId}"]`);
-            if (navButton && navButton.classList.contains('inactive')) return;
-    
+            
+            // --- INÍCIO DA LÓGICA MODIFICADA ---
+            const isInactive = navButton && navButton.classList.contains('inactive');
+
+            if (isInactive && !isSimplificado) {
+                return; // Comportamento original: Pula se inativo e NÃO for simplificado.
+            }
+            // --- FIM DA LÓGICA MODIFICADA ---
+
             const details = document.createElement('details');
             details.className = 'consolidation-chapter';
             details.open = true;
@@ -1194,6 +1201,17 @@ document.addEventListener('DOMContentLoaded', () => {
     
             const contentDiv = document.createElement('div');
             contentDiv.className = 'consolidation-content';
+
+            // --- INÍCIO DA LÓGICA MODIFICADA ---
+            if (isInactive && isSimplificado) {
+                const p = document.createElement('p');
+                p.innerHTML = '<i>Não se aplica ao ETP Simplificado.</i>';
+                contentDiv.appendChild(p);
+                details.appendChild(contentDiv);
+                container.appendChild(details);
+                return; // Pula para o próximo capítulo do loop
+            }
+            // --- FIM DA LÓGICA MODIFICADA ---
             
             const table = document.createElement('table');
             table.className = 'consolidation-table';
@@ -1275,9 +1293,7 @@ document.addEventListener('DOMContentLoaded', () => {
                         const subTbody = document.createElement('tbody');
     
                         item.querySelectorAll('label[for]').forEach(subLabel => {
-                            // --- INÍCIO DA CORREÇÃO ---
                             if (subLabel.closest('.scrollable-checkbox-group')) return;
-                            // --- FIM DA CORREÇÃO ---
 
                             const subFieldId = subLabel.getAttribute('for');
                             const subInput = document.getElementById(subFieldId);
@@ -1320,7 +1336,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-        function getConsolidatedDataForExport() {
+    function getConsolidatedDataForExport() {
 		const data = [];
 		const tabOrder = ['identificacao', 'cap1', 'cap2', 'cap3', 'cap4', 'cap5', 'cap6', 'cap7', 'cap8', 'cap9', 'anexos'];
         const isSimplificado = document.body.classList.contains('etp-simplificado-mode');
@@ -1337,13 +1353,27 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!chapterElement) return;
 
             const navButton = document.querySelector(`.tab-button[data-tab-target="${tabId}"]`);
-            if (navButton && navButton.classList.contains('inactive')) return;
+            const isInactive = navButton && navButton.classList.contains('inactive');
+
+            // --- INÍCIO DA LÓGICA MODIFICADA ---
+            if (isInactive && !isSimplificado) {
+                return;
+            }
+            // --- FIM DA LÓGICA MODIFICADA ---
 
 			const h2 = chapterElement.querySelector('h2');
 			const h2Clone = h2.cloneNode(true);
 			h2Clone.querySelector('.chapter-icon')?.remove();
 			const chapterTitle = h2Clone.textContent.trim();
 			const chapterData = { title: chapterTitle, fields: [], summaryTable: null };
+
+            // --- INÍCIO DA LÓGICA MODIFICADA ---
+            if (isInactive && isSimplificado) {
+                chapterData.isSkipped = true; // Adiciona um marcador
+                data.push(chapterData);
+                return; // Pula para o próximo capítulo do loop
+            }
+            // --- FIM DA LÓGICA MODIFICADA ---
 
             if (tabId === 'cap3') {
                 const labelText = "3.1 Solução escolhida";
@@ -1375,12 +1405,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 const processedRadioGroups = new Set();
 
                 formGroups.forEach(group => {
-                    // --- INÍCIO DA CORREÇÃO ---
-                    // Ignora grupos de formulário que estão dentro de um item dinâmico, pois eles serão processados depois.
                     if (group.closest('.solucao-item, .risco-item, .contratacao-item, .anexo-item')) {
                         return;
                     }
-                    // --- FIM DA CORREÇÃO ---
 
                     if (!isFieldLogicallyActive(group)) return;
 
@@ -1453,6 +1480,11 @@ document.addEventListener('DOMContentLoaded', () => {
 	}
 
 	function generateDocx(data, etpTitle, filename) {
+        // --- INÍCIO DA LÓGICA MODIFICADA ---
+        const isSimplificado = document.body.classList.contains('etp-simplificado-mode');
+        const mainDocTitle = isSimplificado ? "Estudo Técnico Preliminar Simplificado" : "Estudo Técnico Preliminar";
+        // --- FIM DA LÓGICA MODIFICADA ---
+
 		const FONT_STYLE = { font: "Helvetica", color: "000000" };
 		const CELL_MARGINS = { left: 120, right: 120, top: 100, bottom: 100 };
 		const ROW_HEIGHT = { value: 450, rule: HeightRule.AT_LEAST };
@@ -1469,7 +1501,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 		docChildren.push(new Paragraph({
 			alignment: "center", spacing: { after: 100 },
-			children: [new TextRun({ text: "Estudo Técnico Preliminar", size: 44, bold: true, ...FONT_STYLE })]
+			children: [new TextRun({ text: mainDocTitle, size: 44, bold: true, ...FONT_STYLE })]
 		}));
 		docChildren.push(new Paragraph({
 			alignment: "center", spacing: { after: 400 },
@@ -1481,6 +1513,16 @@ document.addEventListener('DOMContentLoaded', () => {
 				spacing: { before: 400, after: 150 },
 				children: [new TextRun({ text: chapter.title, size: 28, bold: true, ...FONT_STYLE })]
 			}));
+
+            // --- INÍCIO DA LÓGICA MODIFICADA ---
+            if (chapter.isSkipped) {
+                docChildren.push(new Paragraph({
+                    spacing: { after: 200 },
+                    children: [new TextRun({ text: "Não se aplica ao ETP Simplificado.", size: 22, italics: true, ...FONT_STYLE })]
+                }));
+                return; // Equivalente a 'continue' no forEach
+            }
+            // --- FIM DA LÓGICA MODIFICADA ---
 
 			if (chapter.summaryTable) {
 				docChildren.push(new Paragraph({
