@@ -52,7 +52,7 @@ window.manualContent = {
     // Capítulo 1
     "c1_1_indicacao_necessidade": {
         conceito: `<h4>Conceito</h4><p>Este é o coração do ETP. Trata-se da descrição clara, direta e precisa do problema que a Administração enfrenta ou da oportunidade de melhoria que se apresenta. O foco deve ser na "dor" da Administração, e não na "receita" (a solução).</p>`,
-        comoPreencher: `<h4>Como Preencher</h4><p>Descreva o "quê" e o "porquê" da necessidade. Essencialmente, responda à pergunta: Qual é o problema a ser resolvido?</p><p><strong>Exemplo:</strong> <em>"Atualização do sistema de videoconferência do Tribunal, com o fim de garantir a segurança e a fidedignidade dos registros de reunião e de sessão de julgamento."</em></p>`,
+        comoPreencher: `<h4>Como Preencher</h4><p>Descreva o "quê" e o "porquê" da necessidade. Essencialmente, responda à pergunta: Qual é o problema a ser resolvido?</p><p><strong>Exemplo:</strong> <em>"Atualização do sistema de videoconferência do Tribunal, com o fim de garantir a segurança e a fidedignidade dos registros de reunião e de sessão de julgamento."</em> O foco não deve ser na solução, e sim na necessidade.</p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
                             <strong>Lei nº 14.133/2021:</strong> O Art. 18, § 1º, I, exige a "descrição da necessidade da contratação, considerado o problema a ser resolvido sob a perspectiva do interesse público".
                         </div>
