@@ -327,6 +327,7 @@ header h1 {
     transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
     margin-bottom: 0;
     background-color: #fff;
+    max-width:94%;
 }
 
 /* Campos que estão DENTRO de um contêiner com botão devem crescer para preencher o espaço */

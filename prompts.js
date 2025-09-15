@@ -30,7 +30,7 @@ const aiFieldPrompts = {
 	
 	// Capítulo 1: Necessidade
 	
-	c1_1_indicacao_necessidade: { guidance: "Descreva o 'quê' e o 'porquê' da necessidade, sem focar na solução. Qual é o problema a ser resolvido ou a oportunidade a ser aproveitada? Ex: 'A atual solução de videoconferência apresenta instabilidades e limitações, prejudicando reuniões estratégicas e sessões remotas, o que demanda uma plataforma mais robusta e confiável.'" },
+	c1_1_indicacao_necessidade: { guidance: "Descreva o 'quê' e o 'porquê' da necessidade, sem dizer qual deve ser a possível solução e sem fazer qualquer menção ao que possivelmente deve ser contratado. Qual é o problema a ser resolvido ou a oportunidade a ser aproveitada? Ex: 'A atual solução de videoconferência apresenta instabilidades e limitações, prejudicando reuniões estratégicas e sessões remotas, o que demanda uma plataforma mais robusta e confiável.'" },
 	
 	c1_2_situacoes_problemas: { guidance: "Detalhe as dificuldades concretas enfrentadas devido à ausência de uma solução. Ex: 'Quedas constantes de conexão durante as sessões, impossibilidade de gravar reuniões importantes, ausência de recursos de transcrição automática, gerando retrabalho manual.'" },
 	
@@ -136,25 +136,21 @@ const aiFieldPrompts = {
 	
 	c3_21_1_indicacao_contratos_ajuste: { guidance: "Indique quais contratos vigentes precisarão ser ajustados e por quê. Ex: 'O Contrato nº XX/2022, de link de internet, precisará ter sua banda ampliada para suportar o tráfego da nova solução.'" },
 	
-	c3_22_tem_requisitos_tic_nao_contemplados: { guidance: "Informe se existem necessidades de TIC (hardware, software, rede) que são pré-requisitos para esta contratação, mas que não fazem parte dela. Isso garante que a infraestrutura estará pronta para receber a nova solução." },
+	c3_22_tem_adequacoes_infra: { guidance: "Informe se a contratação exigirá reformas, adaptações elétricas, de refrigeração ou qualquer outra mudança na infraestrutura física do TSE." },
 	
-	c3_22_1_requisitos_tic_necessarios: { guidance: "Descreva os pré-requisitos de TIC. Ex: 'Para a instalação do novo sistema, é necessário que os servidores de aplicação já estejam atualizados com o sistema operacional XYZ, o que será providenciado pela equipe interna.'" },
+	c3_22_1_descricao_adequacoes: { guidance: "Descreva as adequações necessárias. Ex: 'Será preciso instalar um novo ponto de rede e um circuito elétrico dedicado na sala X do anexo Y.'" },
 	
-	c3_23_tem_adequacoes_infra: { guidance: "Informe se a contratação exigirá reformas, adaptações elétricas, de refrigeração ou qualquer outra mudança na infraestrutura física do TSE." },
+	c3_23_impacto_acessibilidade: { guidance: "Avalie se a solução terá impacto (positivo ou negativo) na acessibilidade para pessoas com deficiência ou mobilidade reduzida, conforme Resolução CNJ nº 401/2021." },
 	
-	c3_23_1_descricao_adequacoes: { guidance: "Descreva as adequações necessárias. Ex: 'Será preciso instalar um novo ponto de rede e um circuito elétrico dedicado na sala X do anexo Y.'" },
+	c3_23_1_acoes_acessibilidade: { guidance: "Se houver impacto, descreva as ações para garantir a acessibilidade. Ex: 'A solução deverá seguir as diretrizes do Modelo de Acessibilidade em Governo Eletrônico (eMAG); os vídeos deverão ter opção de legendas automáticas; a instalação física respeitará as normas de circulação.'" },
 	
-	c3_24_impacto_acessibilidade: { guidance: "Avalie se a solução terá impacto (positivo ou negativo) na acessibilidade para pessoas com deficiência ou mobilidade reduzida, conforme Resolução CNJ nº 401/2021." },
+	c3_24_envolve_software: { guidance: "Informe se o objeto da contratação inclui a aquisição ou o licenciamento de software. Esta resposta afeta a forma como a contratação será classificada e gerenciada." },
 	
-	c3_24_1_acoes_acessibilidade: { guidance: "Se houver impacto, descreva as ações para garantir a acessibilidade. Ex: 'A solução deverá seguir as diretrizes do Modelo de Acessibilidade em Governo Eletrônico (eMAG); os vídeos deverão ter opção de legendas automáticas; a instalação física respeitará as normas de circulação.'" },
+	c3_24_1_tipo_contratacao_software: { guidance: "Se a contratação envolve software, especifique se será uma 'Aquisição' (licença perpétua) ou 'Locação' (licença por assinatura, SaaS)." },
 	
-	c3_25_envolve_software: { guidance: "Informe se o objeto da contratação inclui a aquisição ou o licenciamento de software. Esta resposta afeta a forma como a contratação será classificada e gerenciada." },
+	c3_24_1_1_vida_util_software: { guidance: "No caso de aquisição, estime a vida útil do software (o período em que ele se manterá funcional e relevante), ou indique se é indeterminado." },
 	
-	c3_25_1_tipo_contratacao_software: { guidance: "Se a contratação envolve software, especifique se será uma 'Aquisição' (licença perpétua) ou 'Locação' (licença por assinatura, SaaS)." },
-	
-	c3_25_1_1_vida_util_software: { guidance: "No caso de aquisição, estime a vida útil do software (o período em que ele se manterá funcional e relevante), ou indique se é indeterminado." },
-	
-	c3_25_2_componente_hardware: { guidance: "Informe se o software é parte integrante de um equipamento (embarcado) que também está sendo adquirido. Se sim, o tratamento contábil e de garantia pode ser unificado." },
+	c3_24_2_componente_hardware: { guidance: "Informe se o software é parte integrante de um equipamento (embarcado) que também está sendo adquirido. Se sim, o tratamento contábil e de garantia pode ser unificado." },
 	
 	// Capítulo 4: Valor Estimado
 	

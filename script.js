@@ -315,6 +315,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
+    // NOVO CÓDIGO para a função toggleSrpTab
     function toggleSrpTab() {
         const srpSelect = document.getElementById('c8_2_procedimentos_auxiliares');
         const srpNavButton = document.getElementById('nav_cap9');
@@ -323,7 +324,8 @@ document.addEventListener('DOMContentLoaded', () => {
         const isSrpSelected = srpSelect.value === 'srp';
         const isParentTabActive = !document.querySelector('.tab-button[data-tab-target="cap8"]').classList.contains('inactive');
 
-        srpNavButton.classList.toggle('inactive', !isSrpSelected || !isParentTabActive);
+        // Altera a visibilidade do botão em vez de apenas desativá-lo
+        srpNavButton.style.display = (isSrpSelected && isParentTabActive) ? 'flex' : 'none';
 
         const activeTab = document.querySelector('.tab-content.active');
         if (!isSrpSelected && activeTab && activeTab.id === 'cap9') {
@@ -616,7 +618,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 aiComplianceAnalysisEl.textContent = "Aguardando avaliação...";
                 const fieldLabelEl = document.querySelector(`label[for="${fieldId}"]`);
                 const fieldLabel = fieldLabelEl ? fieldLabelEl.textContent.trim() : "este campo";
-                const compliancePrompt = `${TSE_CONTEXT_INSTRUCTION}\nAvalie o seguinte texto do usuário para o campo "${fieldLabel}":\n---\n"${userText}"\n---\n` + preliminaryCompliance;
+                //Novo trecho para orientação específica do item de acordo com Manual
+                const promptEntry = aiFieldPrompts[fieldId] || dynamicFieldPrompts[fieldId];
+                const specificGuidance = promptEntry ? promptEntry.guidance : "Nenhuma orientação específica encontrada para este campo.";
+                const compliancePrompt = `${TSE_CONTEXT_INSTRUCTION}\nA orientação específica para o campo "${fieldLabel}" é:\n---\n"${specificGuidance}"\n---\nCom base nessa orientação, avalie o seguinte texto do usuário:\n---\n"${userText}"\n---\n` + preliminaryCompliance;
 
                 try {
                     const result = await makeAIRequest(compliancePrompt, 0.4, 1024);
@@ -1809,23 +1814,23 @@ document.addEventListener('DOMContentLoaded', () => {
         applyAiFeatureState(aiConfig.useAI === 'yes');
     }
 
+    // NOVO CÓDIGO para a função applyAiFeatureState
     function applyAiFeatureState(isEnabled) {
-        // MODIFICADO: Agora controla apenas a visibilidade do botão "Gerar Título"
         const generateTitleButton = document.querySelector('[data-action="generate-title-ai"]');
         const titleField = document.getElementById('etp_titulo');
         const titleHelperText = document.getElementById('etp_titulo_ai_helper_text');
-    
+
         if (generateTitleButton) {
             generateTitleButton.style.display = isEnabled ? '' : 'none';
         }
-    
+
         if (titleField) {
-            titleField.readOnly = isEnabled;
+            // A linha que tornava o campo somente leitura foi REMOVIDA.
             titleField.placeholder = isEnabled
-                ? "Será gerado pela IA após preenchimento do Cap. 1"
+                ? "Digite ou clique na varinha mágica para uma sugestão da IA"
                 : "Digite o título identificador do ETP";
         }
-    
+
         if (titleHelperText) {
             titleHelperText.style.display = isEnabled ? 'block' : 'none';
         }
