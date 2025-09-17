@@ -16,8 +16,8 @@
 		<h1><!--<i class="fas fa-brain app-icon" aria-hidden="true"></i>-->Gerador Inteligente de ETP <i class="fas fa-info-circle about-icon" id="btnAbrirSobre" title="Sobre este Aplicativo"></i></h1>
 		<!-- Container para versão, data e botão "Sobre" -->
 		<div class="app-version-container">
-			<!--<span class="app-version">Versão 102</span>-->
-			<!--<span class="update-date">| Atualizado em: 24/07/2025</span>-->
+			<!--<span class="app-version">Versão 103</span>-->
+			<!--<span class="update-date">| Atualizado em: 10/09/2025</span>-->
 			<!--<i class="fas fa-info-circle about-icon" id="btnAbrirSobre" title="Sobre este Aplicativo"></i>-->
 		</div>
 	</header>
@@ -35,7 +35,7 @@
         <div class="beta-alert-content">
             <p>
                 <i class="fas fa-exclamation-triangle"></i>
-                <strong>Versão Beta:</strong> Este aplicativo está em fase de testes, na versão beta nº 102. O <a class="alert_link" href="manual_etp.html" target="_blank">Manual de Elaboração de ETP</a>, que embasa o auxílio ao usuário no aplicativo, foi revisado até o item 3.17. Última atualização: 08/09/2025.
+                <strong>Versão Beta:</strong> Este aplicativo está em fase de testes, na versão beta nº 104. O <a class="alert_link" href="manual_etp.html" target="_blank">Manual de Elaboração de ETP</a>, que embasa o auxílio ao usuário no aplicativo, foi revisado até o fim do capítulo 3. Última atualização: 12/09/2025.
             </p>
         </div>
         <span id="close-beta-alert" title="Fechar aviso">&times;</span>
@@ -94,7 +94,7 @@
                         <button class="ai-help-button" data-action="get-ai-help" data-target-field="etp_titulo"><i class="fas fa-brain" aria-hidden="true"></i></button>
                         <button class="ai-help-button" data-action="generate-title-ai"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i></button>
                     </div>
-                    <small id="etp_titulo_ai_helper_text"><i>O título será sugerido pela IA com base no Capítulo 1. Clique no botão de varinha mágica após preencher o Cap. 1.</i></small>
+                    <small id="etp_titulo_ai_helper_text"><i>Quando a IA está ativa, você pode clicar na varinha mágica (<i class="fas fa-wand-magic-sparkles"></i>) para receber uma sugestão de título, que poderá ser editada.</i></small>
                 </div>
                 <div class="form-group">
                     <label for="etp_numero_processo_sei">I.3 Número do Processo SEI</label>
@@ -106,16 +106,16 @@
                 <div class="form-group">
                     <div class="label-with-help">
                         <label>I.4 Tipo de ETP</label>
-                        <button class="ai-help-button" data-action="get-ai-help" data-target-field="etp_tipo_completo"><i class="fas fa-brain" aria-hidden="true"></i></button>
+                        <button class="ai-help-button" data-action="get-ai-help" data-target-field="etp_tipo"><i class="fas fa-brain" aria-hidden="true"></i></button>
                     </div>
                     <div class="checkbox-group">
                         <span>
                             <input type="radio" id="etp_tipo_completo" name="etp_tipo" value="completo" data-action="toggle-conditional" data-toggle-group="etp_tipo">
-                            <label for="etp_tipo_completo">Completo</label>
+                            <label for="etp_tipo_completo">Completo (padrão)</label>
                         </span>
                         <span>
                             <input type="radio" id="etp_tipo_simplificado" name="etp_tipo" value="simplificado" data-action="toggle-conditional" data-toggle-group="etp_tipo">
-                            <label for="etp_tipo_simplificado">Simplificado</label>
+                            <label for="etp_tipo_simplificado">Simplificado (exige autorização formal)</label>
                         </span>
                     </div>
                 </div>
@@ -643,105 +643,86 @@
 
                 <div class="form-group simplificado-hide">
                     <div class="label-with-help">
-                        <label for="c3_22_tem_requisitos_tic_nao_contemplados">3.22 Há requisitos de TIC que não estão contemplados na contratação, mas que são necessários para ela?</label>
+                        <label for="c3_22_tem_adequacoes_infra">3.22 Há necessidade de adequações nas instalações ou infraestrutura do TSE?</label>
                     </div>
-                    <select id="c3_22_tem_requisitos_tic_nao_contemplados" class="full-width-input" data-action="toggle-conditional" data-toggle-group="requisitos_tic">
+                    <select id="c3_22_tem_adequacoes_infra" class="full-width-input" data-action="toggle-conditional" data-toggle-group="adequacoes_infra">
                         <option value="">Selecione...</option>
                         <option value="sim">Sim</option>
                         <option value="nao">Não</option>
                     </select>
-                    <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_22_tem_requisitos_tic_nao_contemplados"><i class="fas fa-brain" aria-hidden="true"></i></button>
+                    <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_22_tem_adequacoes_infra"><i class="fas fa-brain" aria-hidden="true"></i></button>
                 </div>
-                <div id="conditional_c3_22_requisitos_tic" class="form-group conditional-field simplificado-hide" style="display: none;">
-                    <label for="c3_22_1_requisitos_tic_necessarios">3.22.1 Requisitos de TIC necessários</label>
+                 <div id="conditional_c3_22_adequacoes_infra" class="form-group conditional-field simplificado-hide" style="display: none;">
+                    <label for="c3_22_1_descricao_adequacoes">3.22.1 Descrição das adequações necessárias</label>
                     <div class="input-with-ai">
-                        <textarea id="c3_22_1_requisitos_tic_necessarios" rows="3" placeholder="Informar requisitos de TIC (software, hardware, rede, etc.) que não serão parte desta contratação, mas são indispensáveis..."></textarea>
-                        <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_22_1_requisitos_tic_necessarios"><i class="fas fa-brain" aria-hidden="true"></i></button>
-                    </div>
-                </div>
-
-                <div class="form-group simplificado-hide">
-                    <div class="label-with-help">
-                        <label for="c3_23_tem_adequacoes_infra">3.23 Há necessidade de adequações nas instalações ou infraestrutura do TSE?</label>
-                    </div>
-                    <select id="c3_23_tem_adequacoes_infra" class="full-width-input" data-action="toggle-conditional" data-toggle-group="adequacoes_infra">
-                        <option value="">Selecione...</option>
-                        <option value="sim">Sim</option>
-                        <option value="nao">Não</option>
-                    </select>
-                    <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_23_tem_adequacoes_infra"><i class="fas fa-brain" aria-hidden="true"></i></button>
-                </div>
-                 <div id="conditional_c3_23_adequacoes_infra" class="form-group conditional-field simplificado-hide" style="display: none;">
-                    <label for="c3_23_1_descricao_adequacoes">3.23.1 Descrição das adequações necessárias</label>
-                    <div class="input-with-ai">
-                        <textarea id="c3_23_1_descricao_adequacoes" rows="3" placeholder="Informar necessidade de reformas, mudanças de layout, novos mobiliários, etc..."></textarea>
-                        <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_23_1_descricao_adequacoes"><i class="fas fa-brain" aria-hidden="true"></i></button>
+                        <textarea id="c3_22_1_descricao_adequacoes" rows="3" placeholder="Informar necessidade de reformas, mudanças de layout, novos mobiliários, etc..."></textarea>
+                        <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_22_1_descricao_adequacoes"><i class="fas fa-brain" aria-hidden="true"></i></button>
                     </div>
                 </div>
                 
                 <div class="form-group simplificado-hide">
                     <div class="label-with-help">
-                        <label for="c3_24_impacto_acessibilidade">3.24 A solução escolhida provocará impacto em relação a aspectos de acessibilidade para pessoas com deficiência ou mobilidade reduzida?</label>
+                        <label for="c3_23_impacto_acessibilidade">3.23 A solução escolhida provocará impacto em relação a aspectos de acessibilidade para pessoas com deficiência ou mobilidade reduzida?</label>
                     </div>
-                    <select id="c3_24_impacto_acessibilidade" class="full-width-input" data-action="toggle-conditional" data-toggle-group="acessibilidade">
+                    <select id="c3_23_impacto_acessibilidade" class="full-width-input" data-action="toggle-conditional" data-toggle-group="acessibilidade">
                         <option value="">Selecione...</option>
                         <option value="sim">Sim</option>
                         <option value="nao">Não</option>
                     </select>
-                    <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_24_impacto_acessibilidade"><i class="fas fa-brain" aria-hidden="true"></i></button>
+                    <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_23_impacto_acessibilidade"><i class="fas fa-brain" aria-hidden="true"></i></button>
                 </div>
-                <div id="conditional_c3_24_acessibilidade" class="form-group conditional-field simplificado-hide" style="display: none;">
-                    <label for="c3_24_1_acoes_acessibilidade">3.24.1 Indicação das ações previstas para garantia de acessibilidade</label>
+                <div id="conditional_c3_23_acessibilidade" class="form-group conditional-field simplificado-hide" style="display: none;">
+                    <label for="c3_23_1_acoes_acessibilidade">3.23.1 Indicação das ações previstas para garantia de acessibilidade</label>
                     <div class="input-with-ai">
-                        <textarea id="c3_24_1_acoes_acessibilidade" rows="3" placeholder="Indique as ações, como conformidade com WCAG, acessibilidade física, etc."></textarea>
-                        <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_24_1_acoes_acessibilidade"><i class="fas fa-brain" aria-hidden="true"></i></button>
+                        <textarea id="c3_23_1_acoes_acessibilidade" rows="3" placeholder="Indique as ações, como conformidade com WCAG, acessibilidade física, etc."></textarea>
+                        <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_23_1_acoes_acessibilidade"><i class="fas fa-brain" aria-hidden="true"></i></button>
                     </div>
                 </div>
 
                 <div class="form-group simplificado-hide">
                     <div class="label-with-help">
-                        <label for="c3_25_envolve_software">3.25 A solução escolhida envolve a contratação de software?</label>
+                        <label for="c3_24_envolve_software">3.24 A solução escolhida envolve a contratação de software?</label>
                     </div>
-                    <select id="c3_25_envolve_software" class="full-width-input" data-action="toggle-conditional" data-toggle-group="software_details">
+                    <select id="c3_24_envolve_software" class="full-width-input" data-action="toggle-conditional" data-toggle-group="software_details">
                         <option value="">Selecione...</option>
                         <option value="sim">Sim</option>
                         <option value="nao">Não</option>
                     </select>
-                    <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_25_envolve_software"><i class="fas fa-brain" aria-hidden="true"></i></button>
+                    <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_24_envolve_software"><i class="fas fa-brain" aria-hidden="true"></i></button>
                 </div>
-                <div id="conditional_c3_25_software_detalhes" class="form-group conditional-field simplificado-hide" style="display: none;">
+                <div id="conditional_c3_24_software_detalhes" class="form-group conditional-field simplificado-hide" style="display: none;">
                     <div class="form-group">
                         <div class="label-with-help">
-                            <label for="c3_25_1_tipo_contratacao_software">3.25.1 Como será contratado o software?</label>
+                            <label for="c3_24_1_tipo_contratacao_software">3.24.1 Como será contratado o software?</label>
                         </div>
-                        <select id="c3_25_1_tipo_contratacao_software" class="full-width-input" data-action="toggle-conditional" data-toggle-group="software_aquisicao">
+                        <select id="c3_24_1_tipo_contratacao_software" class="full-width-input" data-action="toggle-conditional" data-toggle-group="software_aquisicao">
                             <option value="">Selecione...</option>
                             <option value="aquisicao">Aquisição</option>
                             <option value="locacao">Locação</option>
                         </select>
-                        <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_25_1_tipo_contratacao_software"><i class="fas fa-brain" aria-hidden="true"></i></button>
+                        <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_24_1_tipo_contratacao_software"><i class="fas fa-brain" aria-hidden="true"></i></button>
                     </div>
-                    <div id="conditional_c3_25_1_aquisicao_detalhes" class="form-group conditional-field" style="display: none;">
+                    <div id="conditional_c3_24_1_aquisicao_detalhes" class="form-group conditional-field" style="display: none;">
                         <div class="label-with-help">
-                            <label for="c3_25_1_1_vida_util_software">3.25.1.1 Qual é a estimativa de vida útil do software?</label>
+                            <label for="c3_24_1_1_vida_util_software">3.24.1.1 Qual é a estimativa de vida útil do software?</label>
                         </div>
-                        <select id="c3_25_1_1_vida_util_software" class="full-width-input">
+                        <select id="c3_24_1_1_vida_util_software" class="full-width-input">
                             <option value="">Selecione...</option>
                             <option value="com_prazo">Com prazo definido</option>
                             <option value="sem_prazo">Sem prazo definido</option>
                         </select>
-                        <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_25_1_1_vida_util_software"><i class="fas fa-brain" aria-hidden="true"></i></button>
+                        <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_24_1_1_vida_util_software"><i class="fas fa-brain" aria-hidden="true"></i></button>
                     </div>
                     <div class="form-group">
                         <div class="label-with-help">
-                            <label for="c3_25_2_componente_hardware">3.25.2 O software será considerado como componente de um hardware que também faça parte da solução escolhida?</label>
+                            <label for="c3_24_2_componente_hardware">3.24.2 O software será considerado como componente de um hardware que também faça parte da solução escolhida?</label>
                         </div>
-                        <select id="c3_25_2_componente_hardware" class="full-width-input">
+                        <select id="c3_24_2_componente_hardware" class="full-width-input">
                             <option value="">Selecione...</option>
                             <option value="sim">Sim</option>
                             <option value="nao">Não</option>
                         </select>
-                        <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_25_2_componente_hardware"><i class="fas fa-brain" aria-hidden="true"></i></button>
+                        <button class="ai-help-button" data-action="get-ai-help" data-target-field="c3_24_2_componente_hardware"><i class="fas fa-brain" aria-hidden="true"></i></button>
                     </div>
                 </div>
             </div>
@@ -1466,7 +1447,7 @@
             <span class="close-button" data-action="close-about-modal">×</span>
             
             <h4><i class="fas fa-info-circle" style="margin-right: 8px;"></i> Sobre o Gerador Inteligente de ETP</h4>
-            <p><strong>Versão do Aplicativo Desktop:</strong> 102, atualizada em 08/09/2025.</p>
+            <p><strong>Versão do Aplicativo Desktop:</strong> 104, atualizada em 12/09/2025.</p>
             <p>Esta ferramenta foi desenvolvida para simplificar e agilizar a elaboração de Estudos Técnicos Preliminares (ETP) no âmbito do Tribunal Superior Eleitoral, alinhando o processo às exigências da Nova Lei de Licitações e Contratos.</p>
             <hr>
 			

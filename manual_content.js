@@ -52,7 +52,7 @@ window.manualContent = {
     // Capítulo 1
     "c1_1_indicacao_necessidade": {
         conceito: `<h4>Conceito</h4><p>Este é o coração do ETP. Trata-se da descrição clara, direta e precisa do problema que a Administração enfrenta ou da oportunidade de melhoria que se apresenta. O foco deve ser na "dor" da Administração, e não na "receita" (a solução).</p>`,
-        comoPreencher: `<h4>Como Preencher</h4><p>Descreva o "quê" e o "porquê" da necessidade. Essencialmente, responda à pergunta: Qual é o problema a ser resolvido?</p><p><strong>Exemplo:</strong> <em>"Atualização do sistema de videoconferência do Tribunal, com o fim de garantir a segurança e a fidedignidade dos registros de reunião e de sessão de julgamento."</em></p>`,
+        comoPreencher: `<h4>Como Preencher</h4><p>Descreva o "quê" e o "porquê" da necessidade. Essencialmente, responda à pergunta: Qual é o problema a ser resolvido?</p><p><strong>Exemplo:</strong> <em>"Atualização do sistema de videoconferência do Tribunal, com o fim de garantir a segurança e a fidedignidade dos registros de reunião e de sessão de julgamento."</em> O foco não deve ser na solução, e sim na necessidade.</p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
                             <strong>Lei nº 14.133/2021:</strong> O Art. 18, § 1º, I, exige a "descrição da necessidade da contratação, considerado o problema a ser resolvido sob a perspectiva do interesse público".
                         </div>
@@ -519,42 +519,38 @@ window.manualContent = {
         conceito: `<h4>Conceito</h4><p>Verifica se a execução do contrato pode exigir deslocamentos de pessoal da contratada (viagens) que gerarão custos de passagens e diárias a serem reembolsados pelo TSE. A previsão desses custos é fundamental para a correta estimativa do valor total da contratação.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Selecione "Sim" se houver previsão de viagens. Se não houver, o edital deve prever que todos os custos de deslocamento correm por conta da contratada.</p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Lei nº 14.133/2021:</strong> O Art. 23, § 1º, estabelece que o valor estimado da contratação deverá ser compatível com os valores praticados pelo mercado, considerados os custos dos insumos. Custos de deslocamento, quando previstos, são insumos do contrato.
-                        </div>
-						<br>
-						<div class="fundamentacao-box">
-                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 10, III, "f", exige a indicação dos custos com deslocamento, diárias e passagens, se houver.
+                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 14, IX, exige que o Termo de Referência seja elaborado com fundamento nos Estudos Técnicos Preliminares e aborde a previsão de serviço eventual a ser prestado em local distinto, mediante estimativa das despesas de aquisição de passagens aéreas e de diárias. Assim, considerando que o Estudo Técnico será a base para elaboração do Termo de Referência, é necessário indicar eventual necessidade de deslocamento. 
                         </div>`
     },
     "c3_18_1_estimativa_passagens": {
         conceito: `<h4>Conceito</h4><p>É a estimativa da quantidade de passagens (aéreas e/ou terrestres) que serão necessárias durante a vigência do contrato.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Apresente uma estimativa justificada. Ex: <em>"Estima-se a necessidade de 4 trechos aéreos (2 viagens de ida e volta) para a vinda do especialista para a instalação inicial e para o treinamento presencial."</em></p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 10, III, "f", exige a estimativa da quantidade de passagens.
+                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 14, IX, exige que o Termo de Referência seja elaborado com fundamento nos Estudos Técnicos Preliminares e aborde a previsão de serviço eventual a ser prestado em local distinto, mediante estimativa das despesas de aquisição de passagens aéreas e de diárias. Assim, considerando que o Estudo Técnico é o momento adequado de justificar exigências que serão inseridas no Termo de Referência, é necessário indicar a estimativa justificada da quantidade de passagens aéreas. 
                         </div>`
     },
     "c3_18_2_estimativa_diarias": {
         conceito: `<h4>Conceito</h4><p>É a estimativa da quantidade de diárias necessárias para cobrir despesas de hospedagem, alimentação e locomoção do pessoal da contratada.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Apresente uma estimativa justificada. Ex: <em>"Estima-se a necessidade de 10 diárias, sendo 5 para cada uma das duas viagens previstas para o especialista."</em></p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 10, III, "f", exige a estimativa da quantidade de diárias.
+                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 14, IX, exige que o Termo de Referência seja elaborado com fundamento nos Estudos Técnicos Preliminares e aborde a previsão de serviço eventual a ser prestado em local distinto, mediante estimativa das despesas de aquisição de passagens aéreas e de diárias. Assim, considerando que o Estudo Técnico é o momento adequado de justificar exigências que serão inseridas no Termo de Referência, é necessário indicar a estimativa justificada da quantidade de diárias. 
                         </div>`
     },
     "c3_19_tem_ordem_servico_inicial": {
         conceito: `<h4>Conceito</h4><p>A Ordem de Serviço (OS) é o documento que autoriza formalmente o início da execução de um serviço ou da entrega de um bem. Prever a necessidade de uma OS dá flexibilidade à Administração para iniciar o contrato no momento mais oportuno.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Selecione "Sim" se o início da execução depender de uma autorização formal após a assinatura do contrato.</p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Lei nº 14.133/2021:</strong> O Art. 92, IV, estabelece que o contrato deverá conter os "prazos de início de etapas de execução". A OS é o instrumento que formaliza esse início.
-                        </div>
-						<br>
-						<div class="fundamentacao-box">
-                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 10, V, exige a indicação dos prazos de início e término da execução contratual.
+                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 14, III, "c", 4, exige que o Termo de Referência seja elaborado com base nos Estudos Técnicos Preliminares, abordando a descrição completa da solução, incluindo a rotina de execução do contrato e sua ordem de execução, quando cabível. Considerando que o Estudo Técnico será a base para elaboração do Termo de Referência, é necessário indicar se haverá necessidade de prever no Termo de Referência a emissão de ordem de serviço inicial. 
                         </div>`
     },
     "c3_19_1_prazo_emissao_os": {
         conceito: `<h4>Conceito</h4><p>Define o prazo máximo que o TSE terá para emitir a primeira Ordem de Serviço após o início da vigência do contrato.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Defina um prazo razoável. Ex: <em>"Até 10 dias úteis."</em></p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
+                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 14, III, "c", 9, exige que o Termo de Referência seja elaborado com base nos Estudos Técnicos Preliminares, abordando a descrição completa da solução, incluindo a rotina de execução do contrato e a indicação do prazo de início e término de execução, considerando que a OS é um marco para o início da execução contratual.
+                        </div>
+                        <br>
+                        <div class="fundamentacao-box">
                             <strong>Princípio da Segurança Jurídica:</strong> Estabelecer um prazo dá previsibilidade tanto para a Administração quanto para a contratada.
                         </div>`
     },
@@ -562,7 +558,7 @@ window.manualContent = {
         conceito: `<h4>Conceito</h4><p>Identifica dependências futuras, ajudando a prever e planejar outras aquisições que serão necessárias para o pleno funcionamento da solução que está sendo contratada agora.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Selecione "Sim" se a implementação desta solução exigirá, no futuro, a contratação de outros serviços ou materiais que não estão incluídos neste ETP.</p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Lei nº 14.133/2021:</strong> O Art. 18, § 1º, VIII, exige que o ETP descreva as "providências a serem adotadas pela Administração", o que inclui o planejamento de contratações correlatas para evitar o fracionamento de despesa.
+                            <strong>Lei nº 14.133/2021:</strong> O Art. 18, §1º, XI, exige que o Estudo Técnico Preliminar informe as contratações correlatas ou interdependentes. 
                         </div>
 						<br>
 						<div class="fundamentacao-box">
@@ -573,98 +569,110 @@ window.manualContent = {
         conceito: `<h4>Conceito</h4><p>É a listagem das futuras contratações que serão necessárias em decorrência da contratação atual.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Liste as futuras contratações necessárias. Ex: <em>"Será necessário contratar um serviço de armazenamento em nuvem para os vídeos gravados pela nova plataforma, pois o armazenamento incluso na solução é limitado."</em></p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 10, III, "b", exige a indicação dos serviços e materiais complementares não contemplados na solução.
+                            <strong>Lei nº 14.133/2021:</strong> O Art. 18, 1º, XI, exige que o Estudo Técnico Preliminar informe as contratações correlatas ou interdependentes.
                         </div>`
     },
     "c3_21_tem_ajuste_contratacoes": {
         conceito: `<h4>Conceito</h4><p>Verifica se a nova solução impactará outros contratos que o TSE já possui, exigindo aditivos ou alterações.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Selecione "Sim" se a nova solução demandará, por exemplo, mais banda de internet, mais espaço de armazenamento em outro contrato, etc.</p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 10, III, "c", exige a indicação da necessidade de ajuste em outras contratações existentes no TSE.
+                            <strong>Princípio do planejamento:</strong> A identificação de possíveis ajustes em contratos vigentes demonstra uma visão estratégica e de longo prazo, evitando a realização de contratações desconectadas.
+                        </div>
+                        <br>
+                        <div class="fundamentacao-box">
+                            <strong>Princípio da eficiência:</strong> Ao identificar a necessidade de ajustes em outros contratos, assegura-se que o conjunto de contratações do TSE seja integrado e que os recursos públicos sejam utilizados da forma mais eficiente possível.
                         </div>`
     },
     "c3_21_1_indicacao_contratos_ajuste": {
         conceito: `<h4>Conceito</h4><p>É a identificação dos contratos vigentes que precisarão ser ajustados e o motivo do ajuste.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Indique quais contratos vigentes precisarão ser ajustados e por quê. Ex: <em>"O Contrato nº XX/2022, de link de internet, precisará ter sua banda ampliada em 500Mbps para suportar o tráfego de vídeo da nova solução."</em></p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 10, III, "c", exige a indicação dos contratos a serem ajustados.
+                            <strong>Princípio do planejamento:</strong> A identificação de possíveis ajustes em contratos vigentes demonstra uma visão estratégica e de longo prazo, evitando a realização de contratações desconectadas.
+                        </div>
+                        <br>
+                        <div class="fundamentacao-box">
+                            <strong>Princípio da eficiência:</strong> Ao identificar a necessidade de ajustes em outros contratos, assegura-se que o conjunto de contratações do TSE seja integrado e que os recursos públicos sejam utilizados da forma mais eficiente possível.
                         </div>`
     },
-    "c3_22_tem_requisitos_tic_nao_contemplados": {
-        conceito: `<h4>Conceito</h4><p>Identifica pré-requisitos de TIC (hardware, software, rede) que são necessários para esta contratação, mas que não fazem parte dela, garantindo que a infraestrutura estará pronta para receber a nova solução.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
-        comoPreencher: `<h4>Como Preencher</h4><p>Selecione "Sim" se houver pré-requisitos de TIC a serem providenciados (seja pela equipe interna ou por outro contrato).</p>`,
-        fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Lei nº 14.133/2021, Art. 18, § 1º, VIII:</strong> O ETP deve prever as "providências a serem adotadas pela Administração".
-                        </div>`
-    },
-    "c3_22_1_requisitos_tic_necessarios": {
-        conceito: `<h4>Conceito</h4><p>É a descrição dos pré-requisitos de TIC que precisam estar prontos para a implantação da solução.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
-        comoPreencher: `<h4>Como Preencher</h4><p>Descreva os pré-requisitos de TIC. Ex: <em>"Para a instalação do novo sistema, é necessário que os servidores de aplicação já estejam atualizados com o sistema operacional XYZ e que as regras de firewall para acesso externo sejam configuradas, o que será providenciado pela equipe interna de redes."</em></p>`,
-        fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Lei nº 14.133/2021, Art. 18, § 1º, VIII.</strong>
-                        </div>`
-    },
-    "c3_23_tem_adequacoes_infra": {
+    "c3_22_tem_adequacoes_infra": {
         conceito: `<h4>Conceito</h4><p>Verifica se a contratação exigirá reformas, adaptações elétricas, de refrigeração ou qualquer outra mudança na infraestrutura física do TSE.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Selecione "Sim" se houver necessidade de qualquer tipo de obra ou adaptação física.</p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 10, III, "i", exige a indicação da necessidade de adequações na infraestrutura física do Tribunal.
+                            <strong>Boas práticas de gestão:</strong> A análise sobre eventual necessidade de adequações na infraestrutura do TSE assegura que a solução escolhida seja viável, coordenada e planejada.
                         </div>`
     },
-    "c3_23_1_descricao_adequacoes": {
+    "c3_22_1_descricao_adequacoes": {
         conceito: `<h4>Conceito</h4><p>É a descrição das adequações de infraestrutura física necessárias.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Descreva as adequações necessárias. Ex: <em>"Será preciso instalar um novo ponto de rede e um circuito elétrico dedicado na sala X do anexo Y para a instalação do novo equipamento."</em></p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 10, III, "i", exige a descrição das adequações.
+                            <strong>Boas práticas de gestão:</strong> A análise sobre eventual necessidade de adequações na infraestrutura do TSE assegura que a solução escolhida seja viável, coordenada e planejada.
                         </div>`
     },
-    "c3_24_impacto_acessibilidade": {
+    "c3_23_impacto_acessibilidade": {
         conceito: `<h4>Conceito</h4><p>Acessibilidade é o direito que garante à pessoa com deficiência ou com mobilidade reduzida viver de forma independente e exercer seus direitos de cidadania. Este campo avalia se a solução a ser contratada promove a acessibilidade ou, ao contrário, cria barreiras.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Avalie se a solução terá impacto (positivo ou negativo) na acessibilidade para pessoas com deficiência ou mobilidade reduzida, conforme a Resolução CNJ nº 401/2021.</p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 10, III, "g", exige a indicação do impacto da solução em relação a aspectos de acessibilidade. <br>
-							<strong>Lei nº 13.146/2015 (Estatuto da Pessoa com Deficiência).</strong> <br>
-                            <strong>Resolução CNJ nº 401/2021:</strong> Dispõe sobre o desenvolvimento de diretrizes de acessibilidade e inclusão de pessoas com deficiência nos órgãos do Poder Judiciário.
+                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 10, IV, “g”, 3 exige que o Estudo Técnico Preliminar indique o detalhamento dos estudos realizados que motivaram a escolha da solução, abordando a avaliação dos impactos na acessibilidade e o que será feito para garanti-la. 
+                        </div>
+                        <br>
+                        <div class="fundamentacao-box">
+                            <strong>Lei n° 14.133/2021:</strong> O Art. 45, VI dispõe que as licitações para obras e serviços de engenharia devem respeitar as normas relativas à acessibilidade para pessoas com deficiência ou com mobilidade reduzida.
+                        </div>
+                        <br>
+                        <div class="fundamentacao-box">
+                            <strong>Resolução CNJ n° 401/2021:</strong> Dispõe sobre as diretrizes voltadas à acessibilidade e à inclusão de pessoas com deficiência nos órgãos do Poder Judiciário.
                         </div>`
     },
-    "c3_24_1_acoes_acessibilidade": {
-        conceito: `<h4>Conceito</h4><p>É a descrição das ações e requisitos que serão incluídos no edital para garantir a acessibilidade da solução.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
-        comoPreencher: `<h4>Como Preencher</h4><p>Se houver impacto, descreva as ações para garantir a acessibilidade. Exemplos:</p>
+    "c3_23_1_acoes_acessibilidade": {
+        conceito: `<h4>Conceito</h4><p>É a descrição das ações e requisitos que serão incluídos no Termo de Referência para garantir a acessibilidade da solução escolhida.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
+        comoPreencher: `<h4>Como Preencher</h4><p>Descreva as ações para garantir a acessibilidade. Exemplos:</p>
                         <ul>
                             <li>"A solução de software deverá seguir as diretrizes do Modelo de Acessibilidade em Governo Eletrônico (eMAG)."</li>
                             <li>"Os vídeos produzidos deverão ter opção de legendas automáticas e audiodescrição."</li>
                             <li>"A instalação física do equipamento respeitará as normas de circulação da ABNT NBR 9050."</li>
                         </ul>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Resolução CNJ nº 401/2021.</strong>
+                            <strong>Instrução Normativa TSE n° 11/2021:</strong> O Art. 10, IV, “g”, 3 exige que o Estudo Técnico Preliminar indique o detalhamento dos estudos realizados que motivaram a escolha da solução, abordando o que será feito para garantir a acessibilidade.
+                        </div>
+                        <br>
+                        <div class="fundamentacao-box">
+                            <strong>Resolução CNJ n° 401/2021:</strong> Dispõe sobre as diretrizes voltadas à acessibilidade e à inclusão de pessoas com deficiência nos órgãos do Poder Judiciário.
                         </div>`
     },
-    "c3_25_envolve_software": {
+    "c3_24_envolve_software": {
         conceito: `<h4>Conceito</h4><p>Verifica se o objeto da contratação inclui a aquisição ou o licenciamento de software. Esta resposta afeta a forma como a contratação será classificada, gerenciada e contabilizada.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Selecione "Sim" se o objeto for um software ou incluir um componente de software relevante.</p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Instrução Normativa TSE nº 11/2021:</strong> O Art. 10, II, "e", exige a identificação de softwares, políticas e modelos de governo a serem observados na análise de viabilidade.
+                            <strong>Manual de Contabilidade Aplicada ao Setor Público:</strong> A análise sobre a natureza do software que compõe a solução é necessária para classificação contábil e orçamentária do objeto.
                         </div>`
     },
-    "c3_25_1_tipo_contratacao_software": {
+    "c3_24_1_tipo_contratacao_software": {
         conceito: `<h4>Conceito</h4><p>Define o modelo de licenciamento do software.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Especifique se será uma <strong>'Aquisição'</strong> (compra de licença perpétua, que se torna um ativo do TSE) ou <strong>'Locação'</strong> (pagamento de uma assinatura periódica pelo direito de uso, como em modelos SaaS - Software as a Service).</p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Princípio do Planejamento e Normas de Contabilidade Aplicadas ao Setor Público (NCASP).</strong>
+                            <strong>Manual de Contabilidade Aplicada ao Setor Público:</strong> A análise sobre a natureza do software que compõe a solução é necessária para classificação contábil e orçamentária do objeto.
+                        </div>
+                        <br>
+                        <div class="fundamentacao-box">
+                            <strong>Norma Brasileira de Contabilidade TSP 08:</strong> Norma de Contabilidade aplicada ao Setor Público que aborda ativo intangível.
                         </div>`
     },
-    "c3_25_1_1_vida_util_software": {
+    "c3_24_1_1_vida_util_software": {
         conceito: `<h4>Conceito</h4><p>A vida útil de um ativo intangível é o período durante o qual se espera que ele gere benefícios econômicos ou de serviço. Essa estimativa é importante para fins de amortização contábil.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
-        comoPreencher: `<h4>Como Preencher</h4><p>No caso de aquisição de licença perpétua, estime o período em que o software se manterá funcional e relevante para o TSE. Se for indeterminado, indique. Para locação (assinatura), este campo não se aplica diretamente.</p>`,
+        comoPreencher: `<h4>Como Preencher</h4><p>No caso de aquisição de licença perpétua, estime o período em que o software se manterá funcional e relevante para o TSE. Se for indeterminado, indique. Para locação (assinatura), este campo não se aplica.</p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Normas de Contabilidade Aplicadas ao Setor Público (NCASP).</strong>
+                            <strong>Norma Brasileira de Contabilidade TSP 08:</strong> Norma de Contabilidade aplicada ao Setor Público que aborda ativo intangível.
                         </div>`
     },
-    "c3_25_2_componente_hardware": {
+    "c3_24_2_componente_hardware": {
         conceito: `<h4>Conceito</h4><p>Verifica se o software é parte integrante de um equipamento (embarcado) que também está sendo adquirido. Um exemplo é o sistema operacional de um servidor ou o firmware de um equipamento de rede.</p><p><em>Nota: Este campo não se aplica ao ETP Simplificado.</em></p>`,
         comoPreencher: `<h4>Como Preencher</h4><p>Selecione "Sim" se o software não puder ser dissociado do hardware. Nesses casos, o tratamento contábil e de garantia pode ser unificado como um único bem.</p>`,
         fundamentacao: `<h4>Fundamentação</h4><div class="fundamentacao-box">
-                            <strong>Normas de Contabilidade Aplicadas ao Setor Público (NCASP).</strong>
+                            <strong>Manual de Contabilidade Aplicada ao Setor Público:</strong> A análise sobre a natureza do software que compõe a solução é necessária para classificação contábil e orçamentária do objeto.
+                        </div>
+                        <br>
+                        <div class="fundamentacao-box">
+                            <strong>Norma Brasileira de Contabilidade TSP 08:</strong> Norma de Contabilidade aplicada ao Setor Público que aborda ativo intangível.
                         </div>`
     },
 
